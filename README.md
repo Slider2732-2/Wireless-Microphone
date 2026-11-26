@@ -21,7 +21,7 @@ The descriptively matching .py should be run from the terminal, inside the direc
 <br>
 <br>
 Specs are - <br>
-Quality: 48kHz, 16 bit transmission and reception <br>
+Quality: 44.1kHz, 16 bit transmission and reception <br>
 Range: Approx 335ft/100m (largely dependent on Wifi router power, location, local conditions) <br>
 Packet loss: None to very low within the expected WiFi range <br>
 
