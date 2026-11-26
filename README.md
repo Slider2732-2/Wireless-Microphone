@@ -3,7 +3,7 @@ A simple project to create a usable wireless microphone.
 The working system in development uses an ESP32-CAM, INMP441 microphone and a Linux PC. <br>
 Range without packet loss is approximately 335ft/100m line of sight to a router inside the house. <BR>
 The mic is suitable for around the house and recordings made outside around the house.<br>
-The aim, has been to reduce the footprint and increase the functionality of the original working system that used an ESP32 Audio KIT v2.2. <br>
+The aim, has been to reduce the footprint and increase the functionality of the original working system that used an ESP32 Audio Kit v2.2. <br>
 Next is to incorporate a SSD1306 screen for displaying WiFi strength and other data. <br>
 A repurposed ESP32-CAM has brought down the final microcontroller size. <br>
 <br>
