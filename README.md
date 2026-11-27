@@ -1,4 +1,7 @@
-A simple project to create a usable wireless microphone.
+A simple project to create a usable wireless microphone.<br>
+It is intended for home use, using WiFi to provide a strong reliable range of 335ft/100m.<br>
+The 44.1kHz 16 bit audio is recorded to a WAV file on the receiving PC.
+<br>
 <br>
 The working system in development uses an ESP32-CAM, INMP441 microphone and a Linux PC. <br>
 Range without packet loss is approximately 335ft/100m line of sight to a router inside the house. <BR>
