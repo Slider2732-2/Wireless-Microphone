@@ -3,12 +3,15 @@ It is intended for home use, using WiFi to provide a strong reliable range of 33
 The 44.1kHz 16 bit audio is recorded to a WAV file on the receiving PC.
 <br>
 <br>
-The working system in development uses an ESP32-CAM, INMP441 microphone and a Linux PC. <br>
+The working system in development uses an ESP32-CAM, INMP441 microphone, SSD1306 screen and a Linux PC. <br>
 Range without packet loss is approximately 335ft/100m line of sight to a router inside the house. <BR>
 The mic is suitable for around the house and recordings made outside around the house.<br>
 The aim, has been to reduce the footprint and increase the functionality of the original working system that used an ESP32 Audio Kit v2.2. <br>
-Next is to incorporate a SSD1306 screen for displaying WiFi strength and other data. <br>
-A repurposed ESP32-CAM has brought down the final microcontroller size. <br>
+<br>
+<br>
+Latest files are: <br>
+ESP32_CAM_WiFiMic_V3.ino <br>
+ESP32_CAM_WiFiMic_V3.py <br>
 <br>
 <br>
 Several factors may determine successful running of the project at this stage:<br>
