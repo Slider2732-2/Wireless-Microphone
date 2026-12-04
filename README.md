@@ -9,7 +9,7 @@ The mic is suitable for around the house and recordings made outside around the 
 The aim, has been to reduce the footprint and increase the functionality of the original working system that used an ESP32 Audio Kit v2.2. <br>
 <br>
 <br>
-Latest files are: <br>
+Latest files are for the finished version - INMP441 mic and SSD1306 screen: <br>
 ESP32_CAM_WiFiMic_V3.ino <br>
 ESP32_CAM_WiFiMic_V3.py <br>
 <br>
